@@ -376,7 +376,7 @@ def load_model():
     weights = torch.load(
         weights_path,
         map_location=device,
-        weights_only=True
+        weights_only=False
     )
 
     model.load_state_dict(weights)
